@@ -13,9 +13,9 @@
 ## 📌 Selected Projects
 <table>
   <tr>
-    <td><a href="https://github.com/FushiGameDev/Mixed-Reality-Training-App"><img src="https://github.com/user-attachments/assets/619e16e2-8864-4356-8245-b54f1d5169a8" width="250"/></a></td>
-    <td><img src="https://github.com/user-attachments/assets/e6b7f75e-ab45-4ab5-a67a-1c3b7d0c1d0f" width="250"/></td>
-    <td><img src="https://github.com/user-attachments/assets/a68c8fee-9f71-4765-800b-0952a935c6b3" width="250"/></td>
+    <td><a href="https://github.com/Kam-Bo/Mixed-Reality-Training-App"><img src="https://github.com/user-attachments/assets/2cb94e9c-7bfc-4970-bb51-0366ebe805ea" width="250"/></a></td>
+    <td><img src="https://github.com/user-attachments/assets/843ff7fc-c75a-4d35-92e8-d0331c3199cd" width="250"/></td>
+    <td><img src="https://github.com/user-attachments/assets/7ac89a15-70a3-45d8-90b3-6cfbfdf257a2" width="250"/></td>
   </tr>
   <tr>
     <td align="center">
@@ -27,7 +27,7 @@
       <i>Unity, C#</i>
     </td>
     <td align="center">
-      <b>🎮 Simple BlackJack</b><br>
+      <b>🎮 Mobile Game </b><br>
       <i>Unity, C#</i>
     </td>
   </tr>
