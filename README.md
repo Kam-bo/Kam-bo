@@ -6,28 +6,28 @@
 ## 🛠 Tech Stack
 - C#, C++, C, Python
 - Git
-- Arduino/ESP
 - Unity, DOTS, Godot
 - Blender
+- Arduino/ESP
 
 ## 📌 Selected Projects
 <table>
   <tr>
     <td><a href="https://github.com/Kam-Bo/Mixed-Reality-Training-App"><img src="https://github.com/user-attachments/assets/2cb94e9c-7bfc-4970-bb51-0366ebe805ea" width="250"/></a></td>
+    <td><a href="https://github.com/Kam-bo/DialogueSystemUnity"><img src="https://github.com/user-attachments/assets/8ed3efc8-3832-440d-b5e9-b053a7864985" width="250"/></a></td>
     <td><img src="https://github.com/user-attachments/assets/843ff7fc-c75a-4d35-92e8-d0331c3199cd" width="250"/></td>
-    <td><img src="https://github.com/user-attachments/assets/7ac89a15-70a3-45d8-90b3-6cfbfdf257a2" width="250"/></td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/FushiGameDev/Mixed-Reality-Training-App"><b>🥽 MR Hololens App</b></a><br>
+      <a href="https://github.com/Kam-Bo/Mixed-Reality-Training-App"><b>🥽 MR Hololens App</b></a><br>
       <i>Unity, C#, MRTK, Json</i>
     </td>
     <td align="center">
-      <b>🎮 GameJam Loop Game</b><br>
-      <i>Unity, C#</i>
+      <a href="https://github.com/Kam-bo/DialogueSystemUnity"><b>🎮 Narrative Dialogue System</b></a><br>
+      <i>Unity, C#, Ink</i>
     </td>
     <td align="center">
-      <b>🎮 Mobile Game </b><br>
+      <b>🎮 GameJam Loop Game</b><br>
       <i>Unity, C#</i>
     </td>
   </tr>
